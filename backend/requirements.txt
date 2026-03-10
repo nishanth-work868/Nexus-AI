@@ -6,3 +6,4 @@ python-docx==1.2.0
 ollama==0.6.1
 numpy==2.4.2
 python-dotenv==1.0.0
+python-multipart==0.0.20
